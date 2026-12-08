@@ -1,9 +1,11 @@
 import type { InjectionKey, Provide, ProvideLazy } from './Providing';
 import { LazyValue, StaticValue, type Value } from './Value';
 
+export type { InjectionKey, Provide, ProvideLazy, Value };
+
 export type ProvidePair<T> = [InjectionKey<T>, T];
 
-interface Piqure {
+export interface Piqure {
   provide: Provide;
   provideLazy: ProvideLazy;
   inject: <T>(key: InjectionKey<T>) => T;
