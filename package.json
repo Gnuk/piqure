@@ -31,8 +31,8 @@
     "test": "vitest",
     "test:ci": "tsc --noEmit && vitest run --coverage",
     "test:coverage": "vitest --coverage",
-    "lint:ci": "eslint",
-    "lint": "eslint --fix",
+    "lint:ci": "oxlint",
+    "lint": "oxlint --fix",
     "format:ci": "prettier --check .",
     "format": "prettier --write ."
   },
@@ -44,16 +44,11 @@
   "author": "Anthony REY",
   "license": "MIT",
   "devDependencies": {
-    "@eslint/js": "^10.0.0",
     "@vitest/coverage-v8": "^5.0.0",
-    "eslint": "^10.0.0",
-    "eslint-import-resolver-typescript": "^4.4.4",
-    "eslint-plugin-import-x": "^4.16.2",
-    "jiti": "^2.5.1",
+    "oxlint": "^1.97.0",
     "prettier": "^3.0.0",
     "tsdown": "^0.23.0",
     "typescript": "^6.0.0",
-    "typescript-eslint": "^8.42.0",
     "vitest": "^5.0.0"
   }
 }
