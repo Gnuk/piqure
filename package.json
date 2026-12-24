@@ -45,7 +45,7 @@
   "license": "MIT",
   "devDependencies": {
     "@vitest/coverage-v8": "^5.0.0",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.97.0",
     "tsdown": "^0.23.0",
     "typescript": "^7.0.0",
